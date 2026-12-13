@@ -1,6 +1,6 @@
 # Awesome-Conversational-BI-Natural-Language-Analytics
 
-# Top Conversational BI & Natural Language Analytics Ecosystem
+## Top Conversational BI & Natural Language Analytics Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Text-to-SQL, Semantic Layers & Self-Hosted GenBI Agents*  
