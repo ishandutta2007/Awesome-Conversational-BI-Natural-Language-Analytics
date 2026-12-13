@@ -27,6 +27,7 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [🤝 How to Contribute](#-how-to-contribute)
 - [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 - [⚠️ Disclaimer](#️-disclaimer)
 
 ---
@@ -102,6 +103,18 @@ Sorted by GitHub star count (descending) for teams seeking **data sovereignty**,
 ## ⭐ Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Conversational-BI-Natural-Language-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Conversational-BI-Natural-Language-Analytics&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring and supporting this repository! 🙏
+
+If you found this list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance!
 
 ---
 
