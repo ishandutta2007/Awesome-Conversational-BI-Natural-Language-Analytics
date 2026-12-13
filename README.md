@@ -1,26 +1,44 @@
-# Awesome-Conversational-BI-Natural-Language-Analytics
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Conversational BI & Natural Language Analytics Banner" width="100%" />
+</p>
 
-## Top Conversational BI & Natural Language Analytics Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Conversational-BI-Natural-Language-Analytics/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Text-to-SQL, Semantic Layers & Self-Hosted GenBI Agents*  
-**Last updated: March 2026**
+# 🚀 Awesome Conversational BI & Natural Language Analytics
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Conversational BI & Natural Language Analytics**. These tools let business users ask questions in plain English and get back charts, tables, and narratives—covering everything from enterprise GenBI platforms with managed semantic layers to open-source engines that translate natural language into governed SQL against your own databases.
+> **A curated, SEO-indexed directory of the top Conversational Business Intelligence (GenBI), Natural Language Analytics, Text-to-SQL, and Semantic Layer platforms—comparing enterprise SaaS tools and self-hosted open-source GitHub projects.**  
+> *Last updated: December 2026*
 
-**Examples** include Databricks Genie, ThoughtSpot Sage/Spotter, Power BI Copilot, WrenAI, Vanna (asksql), and SuperSonic (the category leaders).
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Conversational BI & Natural Language Analytics**. These tools let business users ask questions in plain English and get back governed SQL, charts, tables, and narrative insights—covering everything from enterprise GenBI platforms with managed semantic layers to self-hosted open-source engines.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted conversational analytics, open-source text-to-SQL, and community-driven semantic layers—ideal for teams seeking data sovereignty, avoiding per-query AI fees that compound with usage, and maintaining full control over how metrics are defined and queried. The open-source landscape is genuinely functional: **WrenAI** provides an Apache-2.0 semantic engine with 16k+ stars and MDL-based governance [citation:1][citation:13], **asksql (Vanna fork)** offers a security-focused MIT-licensed text-to-SQL agent with row-level security [citation:7], and **SuperSonic** delivers a MIT-licensed Chat BI platform with logical semantic modeling [citation:1].
+**Key Topics:** `Conversational BI` · `Natural Language Analytics` · `Text-to-SQL` · `GenBI` · `Semantic Layer` · `Self-Hosted AI Analytics` · `Chat BI`
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+---
 
-## SaaS/Hosted Platforms
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [⚠️ Disclaimer](#️-disclaimer)
+
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+- **Market Size:** The specialized **Conversational BI and AI-powered analytics** market is scaling rapidly toward a **$28+ billion valuation by the late 2020s** (with >30% CAGR in enterprise AI data analytics software), built atop a broader global NLP/text analytics market valued at **$36.8B–$45.7B** in 2025–2026.
+- **Market Structure (Moderately Fragmented, Top-Heavy):** The sector is **moderately fragmented** overall—driven by low barriers to entry for specialized Text-to-SQL agents, semantic layers, and agentic BI startups—while remaining **concentrated at the top**, where cloud and BI incumbents (Microsoft, Salesforce/Tableau, Databricks) leverage existing enterprise data stacks to bundle native natural-language assistants.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -29,41 +47,69 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Databricks Genie](https://www.databricks.com/)** *(Databricks)* | Conversational analytics natively embedded in the Databricks lakehouse. Best for organizations standardized on Databricks who want GenBI without a separate vendor. | **Pay-as-you-go** starting at **~$0.07/DBU** for LLM usage after free allowance (plus underlying SQL warehouse compute). Genie One & Genie Agents are **free through Jan 31, 2027**. | **150 DBUs/month free** per named user (≈$10.50/mo value). Free Edition / trial workspaces cap serverless SQL warehouse sizing, active pipelines/apps, and Agent Mode rate limits. | **$7B+** annual revenue run-rate / **$190B** valuation |
 | **[ThoughtSpot Sage (Spotter)](https://www.thoughtspot.com/)** *(ThoughtSpot)* | Search-first analytics with a natural-language bar (Sage renamed Spotter). Best for teams wanting a search bar instead of fixed dashboards. | **Essentials** starts at **$25/user/month** (billed annually, 5–50 users, up to 25M rows); **Pro** starts at **$50/user/month** (or $0.10/credit) for full Spotter AI features. | **14-day free trial** for cloud & embedded environments (restricted user seats, query credits, and warehouse connections) + free developer sandbox (25M row cap). | **$150M+** ARR / **$4.2B** valuation |
 
-## Open-Source GitHub Projects
+---
 
-- **[WrenAI](https://github.com/Canner/WrenAI)**  
-  **The most governance-focused open-source GenBI engine.** **Apache-2.0 core**, **16k+ GitHub stars**, Rust core built on Apache DataFusion [citation:1][citation:13]. **MDL (Modeling Definition Language) semantic layer**: models, relationships, calculated fields, and metric definitions live in **version-controlled YAML/Markdown** you review in a pull request—business logic becomes an asset you own and diff, not tribal knowledge locked in a vendor UI [citation:1][citation:13]. **Governed text-to-SQL** across **22+ data sources** (BigQuery, Snowflake, Databricks, ClickHouse, Postgres, and more) [citation:1][citation:6]. **Agent-ready**: Claude Code, Cursor, Cline, LangChain, and Pydantic AI call Wren as a context layer rather than a separate tool [citation:13]. **Trade-off**: the open-source core focuses on query accuracy—full GenBI dashboards, embedding APIs, and row/column-level security are **commercial edition** features [citation:1]. **Best for teams wanting a governed semantic layer** they can audit and version-control, with an upgrade path to commercial governance.
+## 🛠️ Open-Source GitHub Projects
 
-- **[asksql (Vanna fork)](https://pypi.org/project/asksql/)**  
-  **The security-focused community continuation of Vanna.** **MIT licensed**—keeps the `vanna` import name for compatibility [citation:7]. **Critical security fix**: **SQL generated by the LLM is now read-only by default**; write operations require explicit opt-in (`allow_write_sql: True`) [citation:7]. **Enterprise features**: user-aware permissions that flow through prompts, tool execution, and SQL filtering; **row-level security**; **audit logs** per user; per-user rate limiting via lifecycle hooks [citation:7]. **Streaming responses** with tables, charts, SQL blocks, and narrative summaries via a pre-built `<vanna-chat>` web component [citation:7]. **Works with PostgreSQL, MySQL, Snowflake, BigQuery, Redshift, SQLite, Oracle, SQL Server, DuckDB, ClickHouse**, and more [citation:7]. **Best for teams wanting a secure, self-hosted text-to-SQL agent** with enterprise controls—particularly those who evaluated Vanna but need the read-only fix and audit trails.
+Sorted by GitHub star count (descending) for teams seeking **data sovereignty**, **self-hosted Text-to-SQL**, and **governed semantic layers**:
 
-- **[SuperSonic](https://github.com/tencentmusic/supersonic)**  
-  **A Chat BI and Headless BI platform with logical semantic modeling.** **MIT licensed**, Java services with Docker Compose deployment [citation:1]. **Semantic model**: separates physical data sources from logical metrics, dimensions, and terms—the foundation for accurate natural-language queries [citation:1]. **Permissions**: login and JWT support; fine-grained permissions require version-specific verification [citation:1]. **Best for Java-centric teams** wanting a complete Chat BI platform with semantic modeling rather than a library to embed.
+1. **[Metabase (Metabot)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+   **Mature open-source BI with natural-language Q&A.** AGPL licensed. Includes a semantic layer (metrics, measures, glossary), inherits existing permissions, and is model-agnostic (Anthropic, OpenAI, Bedrock, Gemini). Best for teams already on Metabase.
 
-### Additional Strong Open-Source Options
+2. **[MindsDB](https://github.com/mindsdb/mindsdb)** [![GitHub stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
+   **AI-native federated query & conversational analytics engine.** Connects hundreds of data sources and allows querying structured and unstructured data using natural language and AI-augmented SQL.
 
-- **Metabase (Metabot)** — **Mature open-source BI with natural-language Q&A.** **AGPL licensed**; the **AGPL network clause** may require source disclosure if you offer modified Metabase as a service [citation:1]. **Semantic layer** includes metrics, measures, and a glossary; permissions carry over from Metabase's existing model [citation:1]. **Model-agnostic**: connect Anthropic, OpenAI, Bedrock, or Gemini yourself [citation:1]. **Best for teams already on Metabase** wanting conversational queries without a new platform.
-- **DataLine** — **Self-hosted chat-with-your-database tool** focused on privacy and local-first use, with natural-language SQL, charts, and data exploration [citation:8][citation:15].
-- **PandasAI** — **Conversational interface over Pandas dataframes and SQL databases** with LLM-generated analysis and charts [citation:8][citation:15].
-- **DB-GPT** — **AI-native data app framework with text-to-SQL** capabilities [citation:15].
-- **SQLChat** — **Chat-based SQL client using natural language** [citation:15].
+3. **[PandasAI](https://github.com/sinaptik-ai/pandas-ai)** [![GitHub stars](https://img.shields.io/github/stars/sinaptik-ai/pandas-ai?style=social&color=white)](https://github.com/sinaptik-ai/pandas-ai/stargazers)  
+   **Conversational interface over Pandas DataFrames and SQL databases.** Enables natural-language data analysis, LLM-generated Python/SQL, and automated chart generation.
 
-**Frameworks for building custom systems**: Choose **WrenAI** for a governed, version-controlled semantic layer that feeds AI agents, **asksql** for a secure read-only text-to-SQL agent with audit trails, and **SuperSonic** for a complete Chat BI platform with logical modeling. For teams already on Metabase, **Metabot** adds conversational Q&A without leaving the ecosystem.
+4. **[Vanna (`asksql` fork)](https://github.com/vanna-ai/vanna)** [![GitHub stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
+   **Popular MIT-licensed RAG-based Text-to-SQL framework** (with the security-focused **[asksql](https://pypi.org/project/asksql/)** community fork adding read-only SQL by default, row-level security, per-user audit logs, and `<vanna-chat>` streaming web components).
 
-## How to Contribute
+5. **[Cube](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+   **Universal semantic layer for AI & BI.** Provides governed metric definitions, caching, and access control so LLMs and conversational BI agents query consistent business logic.
+
+6. **[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)** [![GitHub stars](https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social&color=white)](https://github.com/eosphoros-ai/DB-GPT/stargazers)  
+   **AI-native data app framework with Text-to-SQL & multi-agent workflows.** Supports private/local LLMs, RAG over database schemas, and automated chart/report generation.
+
+7. **[WrenAI](https://github.com/Canner/WrenAI)** [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+   **Governance-focused open-source GenBI engine.** Apache-2.0 core built on Rust & Apache DataFusion. Uses **MDL (Modeling Definition Language)** in version-controlled YAML/Markdown for governed Text-to-SQL across 22+ data sources (BigQuery, Snowflake, Databricks, ClickHouse, Postgres).
+
+8. **[Lightdash](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+   **Open-source BI & AI analytics platform built on dbt.** Turns dbt models into a governed semantic layer with self-serve exploration and natural-language AI querying.
+
+9. **[SQLChat](https://github.com/sqlchat/sqlchat)** [![GitHub stars](https://img.shields.io/github/stars/sqlchat/sqlchat?style=social&color=white)](https://github.com/sqlchat/sqlchat/stargazers)  
+   **Chat-based SQL client using natural language.** Lightweight web interface for querying PostgreSQL, MySQL, MSSQL, and TiDB via conversational prompts.
+
+10. **[SuperSonic](https://github.com/tencentmusic/supersonic)** [![GitHub stars](https://img.shields.io/github/stars/tencentmusic/supersonic?style=social&color=white)](https://github.com/tencentmusic/supersonic/stargazers)  
+    **Chat BI & Headless BI platform with logical semantic modeling.** MIT licensed, Java services with Docker Compose deployment. Separates physical data sources from logical metrics, dimensions, and terms.
+
+11. **[DataLine](https://github.com/RamiAwar/dataline)** [![GitHub stars](https://img.shields.io/github/stars/RamiAwar/dataline?style=social&color=white)](https://github.com/RamiAwar/dataline/stargazers)  
+    **Self-hosted, privacy-first chat-with-your-database tool.** Local-first desktop/web app for natural-language SQL, charts, and data exploration.
+
+---
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source (with GitHub stargazers badge for open-source).
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
+⭐ Star the repo if you find it useful!
 
-## Disclaimer
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Conversational-BI-Natural-Language-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Conversational-BI-Natural-Language-Analytics&type=date&legend=top-left)
+
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-- Conversational BI platforms execute generated SQL against production databases; enforce **read-only database roles** for LLM-generated queries where possible (asksql defaults to read-only [citation:7]), validate generated SQL before execution, and audit query logs for anomalies.
-- **The semantic layer is the difference between a demo and a production tool.** **WrenAI's MDL** makes metric definitions reviewable in pull requests—accuracy depends on the model, not the LLM [citation:1][citation:13]. **Metabase's Metabot** inherits existing permissions but carries AGPL obligations if you offer it as a service [citation:1]. **Power BI Copilot requires Fabric capacity**—Pro licenses alone are insufficient, and capacity costs start at ~$263/month [citation:4][citation:11]. **Databricks Genie is free through January 2027**, making it a low-risk evaluation window [citation:2]. **ThoughtSpot's Sage was renamed Spotter**—confirm naming during procurement [citation:3]. **Validate whether you need a governed semantic layer (WrenAI, SuperSonic), a secure agent (asksql), or a managed platform (Genie, Copilot)** before committing.
+- Conversational BI platforms execute generated SQL against production databases; enforce **read-only database roles** for LLM-generated queries where possible, validate generated SQL before execution, and audit query logs for anomalies.
+- **The semantic layer is the difference between a demo and a production tool.** Validate whether you need a governed semantic layer (WrenAI, Cube, SuperSonic, Lightdash), a secure agent (Vanna/asksql), or a managed platform (Databricks Genie, Power BI Copilot, Tableau Pulse) before committing.
 
 ---
 
