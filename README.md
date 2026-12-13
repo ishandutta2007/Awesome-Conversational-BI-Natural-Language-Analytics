@@ -52,39 +52,39 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending) for teams seeking **data sovereignty**, **self-hosted Text-to-SQL**, and **governed semantic layers**:
+Sorted by GitHub Stars_Count (descending) for teams seeking **data sovereignty**, **self-hosted Text-to-SQL**, and **governed semantic layers**:
 
-1. **[Metabase (Metabot)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+1. **[Metabase (Metabot)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
    **Mature open-source BI with natural-language Q&A.** AGPL licensed. Includes a semantic layer (metrics, measures, glossary), inherits existing permissions, and is model-agnostic (Anthropic, OpenAI, Bedrock, Gemini). Best for teams already on Metabase.
 
-2. **[MindsDB](https://github.com/mindsdb/mindsdb)** [![GitHub stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
+2. **[MindsDB](https://github.com/mindsdb/mindsdb)** [![GitHub_Stars](https://img.shields.io/github/stars/mindsdb/mindsdb?style=social&color=white)](https://github.com/mindsdb/mindsdb/stargazers)  
    **AI-native federated query & conversational analytics engine.** Connects hundreds of data sources and allows querying structured and unstructured data using natural language and AI-augmented SQL.
 
-3. **[PandasAI](https://github.com/sinaptik-ai/pandas-ai)** [![GitHub stars](https://img.shields.io/github/stars/sinaptik-ai/pandas-ai?style=social&color=white)](https://github.com/sinaptik-ai/pandas-ai/stargazers)  
+3. **[PandasAI](https://github.com/sinaptik-ai/pandas-ai)** [![GitHub_Stars](https://img.shields.io/github/stars/sinaptik-ai/pandas-ai?style=social&color=white)](https://github.com/sinaptik-ai/pandas-ai/stargazers)  
    **Conversational interface over Pandas DataFrames and SQL databases.** Enables natural-language data analysis, LLM-generated Python/SQL, and automated chart generation.
 
-4. **[Vanna (`asksql` fork)](https://github.com/vanna-ai/vanna)** [![GitHub stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
+4. **[Vanna (`asksql` fork)](https://github.com/vanna-ai/vanna)** [![GitHub_Stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
    **Popular MIT-licensed RAG-based Text-to-SQL framework** (with the security-focused **[asksql](https://pypi.org/project/asksql/)** community fork adding read-only SQL by default, row-level security, per-user audit logs, and `<vanna-chat>` streaming web components).
 
-5. **[Cube](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+5. **[Cube](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
    **Universal semantic layer for AI & BI.** Provides governed metric definitions, caching, and access control so LLMs and conversational BI agents query consistent business logic.
 
-6. **[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)** [![GitHub stars](https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social&color=white)](https://github.com/eosphoros-ai/DB-GPT/stargazers)  
+6. **[DB-GPT](https://github.com/eosphoros-ai/DB-GPT)** [![GitHub_Stars](https://img.shields.io/github/stars/eosphoros-ai/DB-GPT?style=social&color=white)](https://github.com/eosphoros-ai/DB-GPT/stargazers)  
    **AI-native data app framework with Text-to-SQL & multi-agent workflows.** Supports private/local LLMs, RAG over database schemas, and automated chart/report generation.
 
-7. **[WrenAI](https://github.com/Canner/WrenAI)** [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+7. **[WrenAI](https://github.com/Canner/WrenAI)** [![GitHub_Stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
    **Governance-focused open-source GenBI engine.** Apache-2.0 core built on Rust & Apache DataFusion. Uses **MDL (Modeling Definition Language)** in version-controlled YAML/Markdown for governed Text-to-SQL across 22+ data sources (BigQuery, Snowflake, Databricks, ClickHouse, Postgres).
 
-8. **[Lightdash](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+8. **[Lightdash](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
    **Open-source BI & AI analytics platform built on dbt.** Turns dbt models into a governed semantic layer with self-serve exploration and natural-language AI querying.
 
-9. **[SQLChat](https://github.com/sqlchat/sqlchat)** [![GitHub stars](https://img.shields.io/github/stars/sqlchat/sqlchat?style=social&color=white)](https://github.com/sqlchat/sqlchat/stargazers)  
+9. **[SQLChat](https://github.com/sqlchat/sqlchat)** [![GitHub_Stars](https://img.shields.io/github/stars/sqlchat/sqlchat?style=social&color=white)](https://github.com/sqlchat/sqlchat/stargazers)  
    **Chat-based SQL client using natural language.** Lightweight web interface for querying PostgreSQL, MySQL, MSSQL, and TiDB via conversational prompts.
 
-10. **[SuperSonic](https://github.com/tencentmusic/supersonic)** [![GitHub stars](https://img.shields.io/github/stars/tencentmusic/supersonic?style=social&color=white)](https://github.com/tencentmusic/supersonic/stargazers)  
+10. **[SuperSonic](https://github.com/tencentmusic/supersonic)** [![GitHub_Stars](https://img.shields.io/github/stars/tencentmusic/supersonic?style=social&color=white)](https://github.com/tencentmusic/supersonic/stargazers)  
     **Chat BI & Headless BI platform with logical semantic modeling.** MIT licensed, Java services with Docker Compose deployment. Separates physical data sources from logical metrics, dimensions, and terms.
 
-11. **[DataLine](https://github.com/RamiAwar/dataline)** [![GitHub stars](https://img.shields.io/github/stars/RamiAwar/dataline?style=social&color=white)](https://github.com/RamiAwar/dataline/stargazers)  
+11. **[DataLine](https://github.com/RamiAwar/dataline)** [![GitHub_Stars](https://img.shields.io/github/stars/RamiAwar/dataline?style=social&color=white)](https://github.com/RamiAwar/dataline/stargazers)  
     **Self-hosted, privacy-first chat-with-your-database tool.** Local-first desktop/web app for natural-language SQL, charts, and data exploration.
 
 ---
